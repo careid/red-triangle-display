@@ -1,0 +1,1 @@
+Implementation creates a full screen blue background with a centered red triangle using CSS. The triangle is created using CSS border properties.
